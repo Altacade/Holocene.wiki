@@ -1,0 +1,1 @@
+The Holocene programming language is a variation of JavaScript. Currently, it can only be compiled by the Holocene code compiler.
